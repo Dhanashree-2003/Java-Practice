@@ -1,0 +1,145 @@
+/* import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter array size: ");
+        int n = sc.nextInt();
+        int[] nums = new int[n];
+        System.out.println("Enter array elements: ");
+        for (int i = 0; i < n; i++) {
+            nums[i] = sc.nextInt();
+        }
+        System.out.println("enter target: ");
+        int target = sc.nextInt();
+        boolean found = false;
+        for (int i = 0; i < nums.length; i++) {
+            for (int j = i + 1; j < nums.length; j++) {
+                if (nums[j] == target - nums[i]) {
+                    System.out.println("Indices: " + i + "," + j);
+                    found = true;
+                    break;
+                }
+            }
+            if (found) {
+                break;
+            }
+        }
+        if (!found) {
+            System.out.println("No valid pair found.");
+        }
+        sc.close();
+
+    }
+
+}
+
+class Solution {
+    public int[] twoSum(int[] nums, int target) {
+
+        for (int i = 0; i < nums.length; i++) {
+
+            for (int j = i + 1; j < nums.length; j++) {
+
+                if (nums[j] == target - nums[i]) {
+
+                    return new int[] { i, j };
+
+                }
+            }
+        }
+
+        return new int[] {};
+    }
+}
+ */
+
+/* class Student {
+    private int age = 20;
+
+    public void getAge() {
+        System.out.println(age);
+
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Student s = new Student();
+        s.getAge();
+    }
+}
+ */
+
+/* class Animal{
+    void eat(){
+        System.out.println("Animal is eating");
+
+    }
+}
+class Dog extends Animal{
+    void bark(){
+        System.out.println("Dog is barking");
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Dog d=new Dog();
+        d.eat();
+        d.bark();
+    }
+} */
+
+/* class Calculator{
+    int add(int a,int b){
+        return a+b;
+    }
+    int add(int a,int b,int c){
+        return a+b+c;
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Calculator c=new Calculator();
+        System.out.println(c.add(10,29));
+        System.out.println(c.add(10,20,30));
+    }
+} */
+
+/* class Animal{
+    void sound(){
+        System.out.println("Animal makes sound");
+    }
+
+}
+class Dog extends Animal{
+    @Override
+    void sound(){
+        System.out.println("Dog barks");
+    }
+
+
+}
+class Main{
+    public static void main(String[] args){
+        Animal a=new Dog();
+        a.sound();
+    }
+} */
+
+abstract class Vehicle {
+    abstract void start();
+}
+
+class Car extends Vehicle {
+    void start() {
+        System.out.println("Car starts with a key");
+    }
+}
+
+class main {
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.start();
+    }
+}
